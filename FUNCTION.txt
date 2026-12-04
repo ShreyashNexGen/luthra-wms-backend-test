@@ -1,0 +1,33 @@
+add(item: any,id)
+
+{
+  console.log(item,"item")
+  console.log(id,"id")
+let ans = 1;
+const idMap: { [id: number]: number } = {};
+  if(this.dataSource2.length ===0){
+    console.log(id,"id----")
+    const newObj = { ...item, serialumer: id };
+    const addObj = { ...item, serialumer: `${id}.${this.decimal}` };
+    this.dataSource2.push(newObj,addObj);
+  }else if(this.dataSource2.find(obj => obj.matId != item.matId)){
+   
+      const addObj = { ...item, serialumer: id };
+    this.dataSource2.push(addObj);
+    
+     
+  
+  }
+  
+  else {
+    const existingItem = this.dataSource2.find(obj => obj.matId === item.matId);
+    if (existingItem) {
+      const addObj = { ...item, serialumer: `${id}.${this.decimal+1}`};
+    this.dataSource2.push(addObj);
+
+     
+    }
+  }
+  console.log(this.dataSource2,"this.dataSource2.push(newObj)")
+ 
+}

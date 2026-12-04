@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: luthra-wms-backend-test
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: HOSTNAME
+        value: 0.0.0.0
+      - key: SSL
+        value: "false"
+      - key: DB_TYPE
+        value: mysql
+      - key: DB_SSL
+        value: "true"
+      - key: DB_SYNC
+        value: "false"
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_DATABASE
+        sync: false
+      - key: WEBTOKEN_ENCRYPTION_KEY
+        generateValue: true
+      - key: WEBTOKEN_EXPIRATION_TIME
+        value: "2400"
+      - key: JWT_ACCESS_TOKEN_SECRET
+        generateValue: true
+      - key: JWT_ACCESS_TOKEN_EXPIRATION_TIME
+        value: "2400"
+      - key: JWT_REFRESH_TOKEN_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_TOKEN_EXPIRATION_TIME
+        value: "4800"
+      - key: FRONTEND_URL
+        sync: false

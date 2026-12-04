@@ -1,0 +1,12 @@
+customer - drop down list.
+only valid customer code shall appear
+length check and starting digit 
+
+so no .. either 0 or (length check and starting digit check)
+
+returnable date decided by material returnable or not
+
+
+final material list.. MLFB | Short Description in one field
+
+for material which is already added... the alert should contain mlfb | serial no already 
